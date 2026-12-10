@@ -43,4 +43,6 @@ if [[ -z "${CONFIG:-}" ]]; then
     exit 1
 fi
 
+# The wrapper runs the launcher from the already-staged runfiles workspace.
+export BAZEL_BINDIR="${BAZEL_BINDIR:-.}"
 exec "$ESLINT" --config "$CONFIG" "$@"
