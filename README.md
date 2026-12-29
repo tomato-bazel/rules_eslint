@@ -6,8 +6,8 @@ eslint is a Node tool whose binary + plugin/config closure live in your
 `pnpm-lock.yaml`. So `rules_eslint` does **not** fetch eslint. It gives you a
 small `eslint_test` macro that runs *your own* aspect_rules_js-linked eslint
 binary over a set of sources as a Bazel test — the same "consumer supplies the
-binary" shape as [`rules_storybook`](https://github.com/fastverk/rules_storybook)
-and [`rules_nextjs`](https://github.com/fastverk/rules_nextjs).
+binary" shape as [`rules_storybook`](https://github.com/tomato-bazel/rules_storybook)
+and [`rules_nextjs`](https://github.com/tomato-bazel/rules_nextjs).
 
 ## Status: v0.1.0
 
@@ -19,7 +19,7 @@ and [`rules_nextjs`](https://github.com/fastverk/rules_nextjs).
 `.bazelrc`:
 
 ```
-common --registry=https://registry.fastverk.com/
+common --registry=https://registry.tbzl.dev/
 common --registry=https://bcr.bazel.build/
 ```
 
