@@ -1,0 +1,17 @@
+load("@rules_readme//readme:module.bzl", "api_docs", "module_readme")
+
+api_docs(
+    name = "update",
+    docs = {
+        "defs.md": [
+            "//eslint:defs.bzl",
+            "//eslint:defs",
+        ],
+    },
+)
+
+module_readme(
+    name = "module_readme",
+    api = {"defs.md": "`eslint_test`"},
+    template = "README.md.tmpl",
+)

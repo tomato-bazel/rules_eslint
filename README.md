@@ -1,3 +1,4 @@
+<!-- Generated from //docs:README.md.tmpl. Edit that file, then: bazel run //docs:module_readme.write -->
 # rules_eslint
 
 Hermetic eslint runner — lint a workspace's `@npm` eslint binary under Bazel.
@@ -16,16 +17,16 @@ and [`rules_nextjs`](https://github.com/tomato-bazel/rules_nextjs).
 
 ## Install
 
-`.bazelrc`:
+Add the registry to `.bazelrc`. Bazel asks registries in order, so keep it first:
 
 ```
 common --registry=https://registry.tbzl.dev/
 common --registry=https://bcr.bazel.build/
 ```
 
-`MODULE.bazel`:
+Then in `MODULE.bazel`:
 
-```python
+```starlark
 bazel_dep(name = "rules_eslint", version = "0.1.0")
 ```
 
@@ -61,3 +62,7 @@ Because eslint, its plugins, and the flat config all come from your own
 on a `node_modules/.bin/eslint` on the CI runner.
 
 See [`examples/smoke`](examples/smoke) for a complete, self-contained workspace.
+
+## API
+
+- [`defs.md`](docs/defs.md): `eslint_test`

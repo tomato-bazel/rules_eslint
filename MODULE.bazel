@@ -12,8 +12,8 @@ bazel_dep(name = "bazel_skylib", version = "1.8.2")
 # that load path resolvable from the consumer's module graph.
 bazel_dep(name = "rules_shell", version = "0.6.1")
 
-# Dev-only: stardoc renders docs/.
-bazel_dep(name = "stardoc", version = "0.7.2", dev_dependency = True)
+# Dev-only: generates README.md and docs/.
+bazel_dep(name = "rules_readme", version = "0.0.5", dev_dependency = True)
 
 # Dev-only end-to-end smoke: a tiny pnpm workspace with eslint pinned, run
 # through a real `eslint_test` under Bazel. Consumers don't see any of this —
